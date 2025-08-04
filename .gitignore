@@ -1,0 +1,13 @@
+# Java / Spring
+/backend/target/
+**/*.log
+*.class
+
+# Node / Chrome Extensions (optional if any tools used)
+node_modules/
+
+# OS / IDE
+.DS_Store
+*.iml
+.idea/
+.vscode/

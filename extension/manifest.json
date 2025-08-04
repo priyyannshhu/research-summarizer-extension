@@ -1,0 +1,31 @@
+{
+
+    "manifest_version": 3,
+    "version": "1.0",
+    "name": "Priyanshu's Research Assistant",
+    "description": "An AI Powered Chrome extension to assist with research tasks.",
+    "permissions": [
+        "activeTab",
+        "scripting",
+        "storage",
+        "sidePanel"
+    ],
+    "action": {
+        "default_title": "Priyanshu's Research Assistant"
+    },
+    "side_panel": {
+        "default_path": "sidepanel.html"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "host_permissions": [
+        "https://*/*",
+        "http://*/*",
+        "http://localhost:8080/*",
+        "<all_urls>"
+    ],
+    "content_security_policy": {
+        "extension_pages": "script-src 'self'; object-src 'self'"
+    }
+}
